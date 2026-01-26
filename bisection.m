@@ -1,8 +1,8 @@
 % Bisection Method - Fixed function with function-based tolerance
 % ------------------- Problem Details ------------------------
-% 📌 Solves the equation: f(x) = x^3 − x − 2 = 0
-% 📌 Interval: [1, 2]
-% 📌 Tolerance: 0.001
+% - Solves the equation: f(x) = x^3 − x − 2 = 0
+% - Interval: [1, 2]
+% - Tolerance: 0.001
 %
 % Stopping Criterion:
 % → Stop when |f(mid)| < tol for accurate root
